@@ -1,0 +1,24 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Flutter: build web release",
+			"type": "shell",
+			"command": "C:\\src\\flutter\\bin\\flutter.bat",
+			"args": [
+				"build",
+				"web",
+				"--release",
+				"--no-wasm-dry-run"
+			],
+			"options": {
+				"env": {
+					"Path": "C:\\Program Files\\Git\\cmd;${env:Path}"
+				}
+			},
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

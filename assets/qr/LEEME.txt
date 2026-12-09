@@ -1,0 +1,4 @@
+yape_qr.png   -> recorte del QR de Yape (el que se muestra al cobrar)
+yape_full.png -> captura original completa (respaldo)
+
+Para cambiar de cuenta Yape, reemplaza yape_qr.png por el recorte del nuevo QR.
