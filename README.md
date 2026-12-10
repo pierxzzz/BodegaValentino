@@ -2,6 +2,10 @@
 
 Android · iOS · Web · Windows · macOS · Linux
 
+## Aplicación web
+
+Cada actualización de `main` compila y publica la aplicación en [GitHub Pages](https://pierxzzz.github.io/BodegaValentino/). El primer despliegue puede tardar unos minutos y requiere que GitHub Actions pueda habilitar Pages en el repositorio.
+
 ## Puesta en marcha
 
 ```bash
